@@ -112,6 +112,16 @@ contributions, and development journey.
 
 ---
 
+
+## 🐍 My Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sarahvariganji/sarahvariganji/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+
+</div>
+
+
 ## 🤝 Let's Connect
 
 I'm always interested in learning, collaborating, and building
