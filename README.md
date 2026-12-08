@@ -100,15 +100,15 @@ A Flask-based web application for generating academic papers.
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sarahvariganji&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahvariganji&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=sarahvariganji&theme=tokyonight&hide_border=true" width="70%" />
+[![GitHub Profile](https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sarahvariganji)
 
 </div>
+
+Check out my repositories to explore my projects,
+contributions, and development journey.
 
 ---
 
