@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="assets/banner.png" width="100%" alt="Sarah Variganji"/>
+</div>
 <div align="center">
 
 # Hey, I'm Sarah 👋
